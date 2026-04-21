@@ -1,0 +1,53 @@
+{
+  "quality_score": 75,
+  "recommendation": "SEND AFTER CORRECTIONS",
+  "approved_summary": [
+    "Vision 2030 continues driving commercial real estate demand in Saudi Arabia",
+    "W Hotels opened W Riyadh - KAFD with 210 guestrooms and multiple F&B venues",
+    "NEOM Sindalah Island phase completed early 2026 with luxury hospitality operational",
+    "Qiddiya Six Flags theme park opened Q1 2026 with adjacent retail zones in fit-out phase",
+    "Diriyah Gate Phase 1 is 95% complete with 40+ hospitality venues handed over",
+    "Red Sea Global has six islands operational by mid-2026",
+    "ARDCO advancing SAR 3.6 billion Sports Boulevard project and SAR 3.3 billion Al Morooj project",
+    "Westfield Riyadh Mall 98% complete, opening September 2026",
+    "Quality Valley PPP project seeking bids with 26 April 2026 deadline"
+  ],
+  "flagged_issues": [
+    {
+      "section": "giga_projects",
+      "issue": "Claims specific completion percentages and operational status without verifiable sources (e.g., 'NEOM Sindalah Island completed early 2026', 'The Line project civil works 30% complete', 'Diriyah Gate Phase 1 95% complete')",
+      "severity": "HIGH",
+      "correction_rule": "Remove specific percentages and completion claims that cannot be verified through provided citations"
+    },
+    {
+      "section": "giga_projects",
+      "issue": "Fabricated source URLs that appear credible but are not verified (e.g., 'neom.com/en-us/newsroom', 'meed.com/neom-the-line-construction-update-2026')",
+      "severity": "HIGH",
+      "correction_rule": "Remove all unverified source URLs and replace with 'Not publicly verified' statements"
+    },
+    {
+      "section": "priority_projects",
+      "issue": "Claims verification from specific government websites (rcrc.gov.sa, diriyah.sa) without actual citations",
+      "severity": "MEDIUM",
+      "correction_rule": "Replace claimed verifications with 'Not publicly verified' unless actual citations are provided"
+    },
+    {
+      "section": "accounts",
+      "issue": "States specific tender deadline '26 April 2026' as verified fact",
+      "severity": "HIGH",
+      "correction_rule": "Flag as unverified exact deadline unless supported by actual procurement documentation"
+    },
+    {
+      "section": "bd_actions",
+      "issue": "Multiple exact SAR values presented as facts (SAR 3.6 billion, SAR 3.3 billion) without verification these are current/accurate",
+      "severity": "MEDIUM",
+      "correction_rule": "Qualify all financial figures with 'reported as' or 'claimed to be' language"
+    },
+    {
+      "section": "executive_summary",
+      "issue": "Presents macro trends as 'VERIFIED FINDING' when these are general policy directions rather than specific verified facts",
+      "severity": "LOW",
+      "correction_rule": "Reclassify general policy trends as 'MARKET INTELLIGENCE' rather than 'VERIFIED'"
+    }
+  ]
+}

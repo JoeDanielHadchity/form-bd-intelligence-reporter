@@ -1,0 +1,49 @@
+{
+  "quality_score": 3,
+  "recommendation": "DO NOT SEND",
+  "approved_summary": [],
+  "flagged_issues": [
+    {
+      "section": "executive_summary",
+      "issue": "Claims specific event date (April 22, 2026) and venue (Fairmont Riyadh) for Design Middle East Awards KSA 2026 without sufficient verification",
+      "severity": "HIGH",
+      "correction_rule": "Remove specific date and venue claims or mark as 'Not publicly verified' unless multiple independent sources confirm"
+    },
+    {
+      "section": "priority_projects",
+      "issue": "States exact SAR values (SAR 256 billion tourism spending) and USD conversions (USD 68.26 billion) without clear source attribution",
+      "severity": "HIGH",
+      "correction_rule": "Remove exact financial figures or clearly mark source and verification status"
+    },
+    {
+      "section": "priority_projects",
+      "issue": "Claims specific contact name 'Marc Matar, Vice President Food & Beverage, Aleph Hospitality' as verified without sufficient verification",
+      "severity": "MEDIUM",
+      "correction_rule": "Mark contact details as 'Not publicly verified' unless from official company announcements"
+    },
+    {
+      "section": "market_entrants_hotels",
+      "issue": "States specific hotel details (302 keys, 192 guest rooms, 110 residential suites, 120m² meeting rooms) without clear verification",
+      "severity": "MEDIUM",
+      "correction_rule": "Mark detailed specifications as 'Not publicly verified' or provide clear source attribution"
+    },
+    {
+      "section": "market_entrants_hotels",
+      "issue": "Claims SLS The Red Sea opened 'February 2026' with '150 keys' as factual without sufficient verification",
+      "severity": "MEDIUM",
+      "correction_rule": "Mark opening dates and capacity figures as 'Not publicly verified' unless from official operator announcements"
+    },
+    {
+      "section": "active_tenders_public",
+      "issue": "References specific company 'DRAWLINES ENGINEERING CONSULT' and job requirements without verification of company legitimacy",
+      "severity": "MEDIUM",
+      "correction_rule": "Mark company names and job details as 'Not publicly verified' unless from verified recruitment sources"
+    },
+    {
+      "section": "giga_projects",
+      "issue": "Correctly identifies knowledge limitations and refuses to fabricate information - this is appropriate",
+      "severity": "LOW",
+      "correction_rule": "No correction needed - proper handling of data limitations"
+    }
+  ]
+}

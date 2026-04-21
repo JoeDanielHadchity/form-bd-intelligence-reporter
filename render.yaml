@@ -1,0 +1,41 @@
+services:
+  - type: web
+    name: form-bd-intelligence-reporter
+    runtime: node
+    plan: starter
+    buildCommand: npm install
+    startCommand: npm run server
+    autoDeploy: true
+    envVars:
+      - key: NODE_VERSION
+        value: 24.14.0
+      - key: REPORT_TIMEZONE
+        value: Asia/Riyadh
+      - key: SEND_EMAIL
+        value: "true"
+      - key: MAX_SEARCH_SECTIONS
+        value: ""
+      - key: REQUIRE_TRIGGER_SECRET
+        value: "true"
+      - key: PORT
+        value: "10000"
+      - key: REPORT_TRIGGER_SECRET
+        sync: false
+      - key: PERPLEXITY_API_KEY
+        sync: false
+      - key: ANTHROPIC_API_KEY
+        sync: false
+      - key: SMTP_HOST
+        value: smtp.gmail.com
+      - key: SMTP_PORT
+        value: "465"
+      - key: SMTP_SECURE
+        value: "true"
+      - key: SMTP_USER
+        sync: false
+      - key: SMTP_PASS
+        sync: false
+      - key: EMAIL_FROM
+        sync: false
+      - key: EMAIL_TO
+        sync: false

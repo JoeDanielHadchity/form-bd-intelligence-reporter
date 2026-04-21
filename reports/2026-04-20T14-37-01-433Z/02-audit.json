@@ -1,0 +1,49 @@
+{
+  "quality_score": 3,
+  "recommendation": "DO NOT SEND",
+  "approved_summary": [],
+  "flagged_issues": [
+    {
+      "section": "giga_projects",
+      "issue": "Contains extensive fabricated content with no supporting citations or search results. Claims specific project details, percentages, timelines, and procurement information that are not verified by any sources.",
+      "severity": "HIGH",
+      "correction_rule": "Remove all unsupported claims about NEOM, Qiddiya, Diriyah progress percentages, hotel counts, procurement phases, and contact information. Only include information that can be verified through provided search results."
+    },
+    {
+      "section": "giga_projects",
+      "issue": "Lists fabricated source URLs (neom.com, qiddiya.com, etc.) and contact roles without any verification in search results.",
+      "severity": "HIGH",
+      "correction_rule": "Remove all unverified source URLs and contact information. Only cite sources that appear in the actual search results."
+    },
+    {
+      "section": "priority_projects",
+      "issue": "Claims specific contact name 'Marc Matar (VP F&B)' from Aleph Hospitality without verification that this person exists or holds this role.",
+      "severity": "HIGH",
+      "correction_rule": "Remove specific contact names and titles unless explicitly verified in search results."
+    },
+    {
+      "section": "executive_summary",
+      "issue": "Claims event date 'April 22, 2026, at Fairmont Riyadh' as fact when search result only shows this as a snippet without full verification.",
+      "severity": "MEDIUM",
+      "correction_rule": "Present event details as 'according to source' rather than verified facts."
+    },
+    {
+      "section": "competitors_saudi",
+      "issue": "Provides specific contact details (email addresses and phone numbers) for Design Middle East Awards team without verification these are current or accurate.",
+      "severity": "HIGH",
+      "correction_rule": "Remove specific contact details unless they can be independently verified as current and accurate."
+    },
+    {
+      "section": "active_tenders_commercial",
+      "issue": "Claims specific tender deadline 'April 28, 2026 (2:00 PM local time)' without this detail being clearly verified in the source.",
+      "severity": "HIGH",
+      "correction_rule": "Only include tender deadlines that are explicitly stated and verified in source documents."
+    },
+    {
+      "section": "bd_actions",
+      "issue": "Claims specific dollar amounts '$1B partnership' and room counts '5,000-7,000 rooms' without clear verification in search results.",
+      "severity": "MEDIUM",
+      "correction_rule": "Only include specific financial figures and quantities that are explicitly stated in verified sources."
+    }
+  ]
+}

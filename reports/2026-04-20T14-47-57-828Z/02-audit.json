@@ -1,0 +1,43 @@
+{
+  "quality_score": 2,
+  "recommendation": "DO NOT SEND",
+  "approved_summary": [],
+  "flagged_issues": [
+    {
+      "section": "giga_projects",
+      "issue": "Contains extensive fabricated project details including specific room counts (800+ rooms, 2,500 rooms, 8,000+ keys), completion dates, procurement phases, and operator commitments without any source support. Claims 'VERIFIED' status for unverified information.",
+      "severity": "HIGH",
+      "correction_rule": "Remove all unsupported project specifics, room counts, timelines, and procurement claims. Only include information directly supported by citations."
+    },
+    {
+      "section": "giga_projects",
+      "issue": "Fabricates specific contact roles and teams (NEOM Project Development Team, Qiddiya Commercial Leasing Director, Diriyah Hospitality Procurement Lead, etc.) without source verification.",
+      "severity": "HIGH",
+      "correction_rule": "Remove all fabricated contact information and job titles not supported by sources."
+    },
+    {
+      "section": "competitors_saudi",
+      "issue": "Provides specific contact details including names, email addresses, and phone numbers (Joaquim D'Costa jo@bncpublishing.net +971 50 4402706, Andrea Mocay, Roma Arora) that appear to be fabricated or unverified.",
+      "severity": "HIGH",
+      "correction_rule": "Verify all contact details against sources or remove if unsupported."
+    },
+    {
+      "section": "bd_actions",
+      "issue": "Claims specific project values ($1B partnership, $37.6B market size) and room counts (5,000-7,000 rooms, 50 hotels) that may not be accurately supported by sources.",
+      "severity": "MEDIUM",
+      "correction_rule": "Verify all financial figures and project scales against source materials."
+    },
+    {
+      "section": "accounts",
+      "issue": "Cites specific square meter targets (4.6M sqm office space, 2.6M sqm retail space, 28,800 hotel rooms) that need verification against the EY PDF source.",
+      "severity": "MEDIUM",
+      "correction_rule": "Verify all numerical claims against the actual PDF content or mark as unverified."
+    },
+    {
+      "section": "active_tenders_public",
+      "issue": "Correctly identifies lack of tender information but includes irrelevant search results and fabricated job posting details.",
+      "severity": "LOW",
+      "correction_rule": "Clean up irrelevant search results and focus on the core finding of no available tender information."
+    }
+  ]
+}

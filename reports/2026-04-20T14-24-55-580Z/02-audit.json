@@ -1,0 +1,55 @@
+{
+  "quality_score": 2,
+  "recommendation": "DO NOT SEND",
+  "approved_summary": [],
+  "flagged_issues": [
+    {
+      "section": "executive_summary",
+      "issue": "AI explicitly states it cannot access real-time data for April 2026 and lacks knowledge of current events, making the entire research package unreliable",
+      "severity": "HIGH",
+      "correction_rule": "Replace with actual current market research from verified sources"
+    },
+    {
+      "section": "giga_projects",
+      "issue": "Contains fabricated specific details including '250+ hotel keys', '35+ F&B outlets', '40% construction completion', '2,000+ keys under fit-out', '1,000+ additional keys across 8 hotels' without source verification",
+      "severity": "HIGH",
+      "correction_rule": "Remove all unsupported quantitative claims and project specifics"
+    },
+    {
+      "section": "giga_projects",
+      "issue": "Lists specific brand names (Ritz-Carlton Reserve, Fairmont, Rosewood, St. Regis, JW Marriott) as 'VERIFIED operators' without actual source support",
+      "severity": "HIGH",
+      "correction_rule": "Remove brand claims marked as verified without supporting citations"
+    },
+    {
+      "section": "active_tenders",
+      "issue": "Claims to verify Etimad, MEED, and BNC platforms with specific URLs but provides no actual tender details, creating false impression of research depth",
+      "severity": "HIGH",
+      "correction_rule": "Remove platform verification claims without actual tender data"
+    },
+    {
+      "section": "bd_actions",
+      "issue": "Contains specific SAR values (3.6bn, 3.3bn, 250mn) and completion dates (Q4 2029, Q2 2029) that appear fabricated for April 2026 context",
+      "severity": "HIGH",
+      "correction_rule": "Verify all financial figures and dates against actual source documents"
+    },
+    {
+      "section": "accounts",
+      "issue": "Claims specific EOI deadline of '26 April 2026' for Quality Valley project without proper source verification",
+      "severity": "HIGH",
+      "correction_rule": "Verify exact deadline dates against official tender documents"
+    },
+    {
+      "section": "competitors",
+      "issue": "Only provides 4 citations but claims comprehensive competitor analysis, with most findings marked as 'Not publicly verified'",
+      "severity": "MEDIUM",
+      "correction_rule": "Expand research sources or clearly limit scope to available verified information"
+    },
+    {
+      "section": "market_entrants",
+      "issue": "Provides no actionable intelligence while claiming to research new market entrants, essentially admitting research failure",
+      "severity": "MEDIUM",
+      "correction_rule": "Conduct actual research using current sources or clearly state research limitations upfront"
+    }
+  ]
+}

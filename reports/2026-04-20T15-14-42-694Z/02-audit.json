@@ -1,0 +1,55 @@
+{
+  "quality_score": 3,
+  "recommendation": "DO NOT SEND",
+  "approved_summary": [],
+  "flagged_issues": [
+    {
+      "section": "priority_projects",
+      "issue": "Unsupported exact SAR value claim: 'tourism spend (SAR 256B in 2024, +8% forecast 2025)' not found in cited sources",
+      "severity": "HIGH",
+      "correction_rule": "Remove specific SAR figures not directly supported by source content"
+    },
+    {
+      "section": "priority_projects",
+      "issue": "Unsupported exact contact detail: 'Marc Matar appointed as Vice President, Food & Beverage' - source only mentions the role exists but doesn't verify this as a contact for BD purposes",
+      "severity": "MEDIUM",
+      "correction_rule": "Flag executive names as 'mentioned in sources' rather than presenting as verified BD contacts"
+    },
+    {
+      "section": "giga_projects",
+      "issue": "Unsupported exact deadline: 'Trojena's 2029 Asian Winter Games postponed' - source doesn't provide this specific deadline",
+      "severity": "HIGH",
+      "correction_rule": "Remove specific dates/deadlines not explicitly stated in source material"
+    },
+    {
+      "section": "giga_projects",
+      "issue": "Unsupported exact contract value: 'Hyundai E&C's $540M tunnel (March 12, 2026)' - specific dollar amount and date not verified in sources",
+      "severity": "HIGH",
+      "correction_rule": "Remove specific contract values and dates not directly cited from sources"
+    },
+    {
+      "section": "office_entrants_rhq",
+      "issue": "Unsupported exact investment figure: 'more than 2 billion riyals ($532 million)' - conversion rate calculation not supported by source",
+      "severity": "MEDIUM",
+      "correction_rule": "Use only the original currency figures provided in sources without conversions"
+    },
+    {
+      "section": "competitors_saudi",
+      "issue": "Unsupported exact contact details: Phone numbers and email addresses for Design Middle East Awards contacts (+971 50 4402706, jo@bncpublishing.net, etc.) not verified in provided sources",
+      "severity": "HIGH",
+      "correction_rule": "Remove specific contact details (emails, phone numbers) not directly found in source content"
+    },
+    {
+      "section": "accounts",
+      "issue": "Unsupported exact tender deadline: 'bid deadline 26 April 2026' for Quality Valley project not verified in MEED source",
+      "severity": "HIGH",
+      "correction_rule": "Remove specific tender deadlines not explicitly stated in source material"
+    },
+    {
+      "section": "accounts",
+      "issue": "Unsupported exact project size: '191,000 sqm mixed-use development' - specific square meterage not verified in cited MEED source",
+      "severity": "HIGH",
+      "correction_rule": "Remove specific project dimensions/sizes not directly supported by sources"
+    }
+  ]
+}

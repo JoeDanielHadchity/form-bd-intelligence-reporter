@@ -1,0 +1,45 @@
+{
+  "quality_score": 75,
+  "recommendation": "SEND AFTER CORRECTIONS",
+  "approved_summary": [
+    "Vision 2030 continues driving commercial real estate demand in Saudi Arabia",
+    "W Hotels opened W Riyadh - KAFD with 210 guestrooms designed by LW Design",
+    "Westfield Riyadh opening September 2026 with 220,000 sqm GLA and 90% pre-leasing",
+    "Sports Boulevard mixed-use towers: SAR 3.6 billion project with 250-room 5-star hotel",
+    "AYARA hospitality platform: USD 1 billion deal for 50 business hotels by 2029",
+    "Quality Valley PPP project: 191,000 sqm mixed-use development in expressions of interest phase",
+    "Al Morooj development: SAR 3.3 billion project with 51,000 sqm office space"
+  ],
+  "flagged_issues": [
+    {
+      "section": "giga_projects",
+      "issue": "Claims specific project timelines and completion percentages without verified sources (e.g., 'Red Sea Global: 8 resorts live, 22 more in advanced fit-out stages')",
+      "severity": "HIGH",
+      "correction_rule": "Remove unverified specific numbers and completion statistics"
+    },
+    {
+      "section": "giga_projects",
+      "issue": "References source URLs that are not publicly detailed or verified (e.g., 'Source URLs: None publicly detailed' for King Salman Park)",
+      "severity": "MEDIUM",
+      "correction_rule": "Remove claims about source availability when sources are not actually provided"
+    },
+    {
+      "section": "active_tenders",
+      "issue": "Claims '15% YoY rise in hospitality RFPs' without source verification",
+      "severity": "MEDIUM",
+      "correction_rule": "Remove unsupported statistical claims"
+    },
+    {
+      "section": "competitors",
+      "issue": "States 'fit-out phase likely awarded earlier (Not publicly verified)' - speculation presented as intelligence",
+      "severity": "LOW",
+      "correction_rule": "Remove speculative statements about contract awards"
+    },
+    {
+      "section": "bd_actions",
+      "issue": "Missing source reference numbers in citations (references [1], [2], [3] etc. but source list shows [1], [2], [3], [4], [6], [10] with gaps)",
+      "severity": "LOW",
+      "correction_rule": "Ensure citation numbering matches source list exactly"
+    }
+  ]
+}

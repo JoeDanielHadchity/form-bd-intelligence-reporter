@@ -1,0 +1,73 @@
+{
+  "quality_score": 3,
+  "recommendation": "DO NOT SEND",
+  "approved_summary": [],
+  "flagged_issues": [
+    {
+      "section": "executive_summary",
+      "issue": "Claims specific event date (April 22, 2026) and venue (Fairmont Riyadh) without verification that these details are accurate for the current date context",
+      "severity": "MEDIUM",
+      "correction_rule": "Verify all event dates and venues are current and accurate before including specific details"
+    },
+    {
+      "section": "priority_projects",
+      "issue": "States 'IHG Hotels & Resorts signed agreements in May 2025' but provides no verification this information is current or accurate",
+      "severity": "HIGH",
+      "correction_rule": "Remove or clearly mark as unverified any specific contract details, signing dates, or commercial agreements without current source verification"
+    },
+    {
+      "section": "priority_projects",
+      "issue": "Claims specific SAR values (SAR 256 billion, USD 68.26 billion) and growth percentages without current verification",
+      "severity": "HIGH",
+      "correction_rule": "Remove specific financial figures and percentages unless directly supported by current, verified sources"
+    },
+    {
+      "section": "giga_projects",
+      "issue": "Claims specific contract termination details (Hyundai $540 million, Webuild $5 billion) and exact dates (March 12, 2026) without verification",
+      "severity": "HIGH",
+      "correction_rule": "Remove specific contract values, termination dates, and company names unless directly verified from official sources"
+    },
+    {
+      "section": "giga_projects",
+      "issue": "Attributes direct quotes to 'PIF Governor Yasir Al-Rumayyan' without verification of the quote or context",
+      "severity": "HIGH",
+      "correction_rule": "Remove direct quotes and attributions unless verified from official transcripts or press releases"
+    },
+    {
+      "section": "market_entrants_hotels",
+      "issue": "Claims 'W Riyadh opened in King Abdullah Financial District' as fact without current verification",
+      "severity": "MEDIUM",
+      "correction_rule": "Mark hotel opening claims as unverified unless supported by current official announcements"
+    },
+    {
+      "section": "office_entrants_rhq",
+      "issue": "States specific opening date (April 12, 2026) and location (Majdoul Tower) for Lenovo headquarters without current verification",
+      "severity": "HIGH",
+      "correction_rule": "Remove specific dates, locations, and company expansion details unless verified from current official sources"
+    },
+    {
+      "section": "office_entrants_rhq",
+      "issue": "Claims specific investment amount (SAR 2 billion) without current source verification",
+      "severity": "HIGH",
+      "correction_rule": "Remove specific investment figures unless directly supported by verified current sources"
+    },
+    {
+      "section": "competitors_saudi",
+      "issue": "Provides specific contact details (email addresses and phone numbers) for individuals without verification these are current and accurate",
+      "severity": "HIGH",
+      "correction_rule": "Remove all specific contact details unless verified as current and publicly available"
+    },
+    {
+      "section": "accounts",
+      "issue": "Claims specific EOI deadline (26 April 2026) and project details for Quality Valley Riyadh without current verification",
+      "severity": "HIGH",
+      "correction_rule": "Remove specific tender deadlines, project values, and procurement details unless verified from current official sources"
+    },
+    {
+      "section": "accounts",
+      "issue": "States specific investment allocation (~$1B) for business hotels without current source verification",
+      "severity": "HIGH",
+      "correction_rule": "Remove specific investment figures and allocation details unless supported by verified current sources"
+    }
+  ]
+}
